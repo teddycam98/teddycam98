@@ -1,6 +1,6 @@
 <img src="assets/banner.svg" alt="Tedy Camasca, Junior Full-Stack Developer from Ayacucho, Peru" width="100%">
 
-Hi, I'm Tedy 👋 I build web applications from the database to the screen. I'm a **software development ** and an **Information Systems Engineering student** in Ayacucho, Peru (GPA 17/20, top 10% of class).
+Hi, I'm Tedy 👋 I build web applications from the database to the screen. I'm a **software development** and an **Information Systems Engineering student** in Ayacucho, Peru (GPA 17/20, top 10% of class).
 
 - 🔭 Working with **Angular, Spring Boot and PostgreSQL**
 - 🌱 Looking to grow in teams that build products for real people
